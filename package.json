@@ -1,0 +1,9 @@
+{
+  "name": "inference-compatibility",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {"node": ">=22.15"},
+  "scripts": {"test":"node --test", "plan":"node run.mjs plan"},
+  "license": "MIT"
+}
